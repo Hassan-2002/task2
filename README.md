@@ -1,3 +1,9 @@
+# Module-Based Workflow UI
+
+![View Mode](./src/assets/screeshot1.png)
+![Edit Mode](./src/assets/screenshot2.png)
+![Highlights](./src/assets/screenshot3.png)
+
 ## Tech Stack & Setup
 
 I chose the most common and widely used tools for building this application for speed and simplicity.

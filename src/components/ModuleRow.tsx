@@ -72,7 +72,7 @@ function ModuleRow({ module, categoryIndex, moduleIndex, isEditMode, saved, show
         return (
           <div key={field} className="col-span-2 flex justify-center">
             <label onClick={() => toggle(field)} className="flex items-center gap-2 px-2 py-1 rounded cursor-pointer">
-              <span className={`inline-flex items-center justify-center w-5 h-5 rounded border-2 border-gray-300 transition-colors ${changed ? "bg-amber-500" : "bg-white"}`}>
+              <span className={`inline-flex items-center justify-center w-5 h-5 rounded border-2 border-gray-300 transition-colors ${changed ? "bg-amber-600" : "bg-white"}`}>
                 {checked && <CheckIcon className={`w-3.5 h-3.5 ${changed ? "text-white" : "text-blue-500"}`} strokeWidth={2.5} />}
               </span>
               <span className="font-medium text-gray-700">{label}</span>
@@ -88,7 +88,7 @@ function ModuleRow({ module, categoryIndex, moduleIndex, isEditMode, saved, show
               type="button"
               onClick={() => toggle("mandate")}
               className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${
-                didChange("mandate") ? "bg-amber-500" : module.mandate ? "bg-blue-500" : "bg-gray-300"
+                didChange("mandate") ? "bg-amber-600" : module.mandate ? "bg-blue-500" : "bg-gray-300"
               }`}
             >
               <span className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${module.mandate ? "translate-x-6" : "translate-x-1"}`} />

@@ -88,7 +88,7 @@ function WorkflowManager() {
               <div className="flex items-center justify-between mt-6">
                 <p className="text-sm text-gray-400">
                   Note:{" "}
-                  <span className="text-amber-500">
+                  <span className="text-amber-600">
                     New/edited fields are highlighted
                   </span>
                 </p>
@@ -102,7 +102,7 @@ function WorkflowManager() {
                   </button>
                   <button
                     type="submit"
-                    className="px-8 py-2.5 bg-amber-500 text-white rounded-md font-bold hover:bg-amber-600 hover:cursor-pointer transition-colors"
+                    className="px-8 py-2.5 bg-amber-600 text-white rounded-md font-bold hover:bg-amber-700 hover:cursor-pointer transition-colors"
                   >
                     Update
                   </button>
